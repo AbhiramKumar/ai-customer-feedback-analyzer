@@ -36,7 +36,3 @@ Customer Form → AI Agent → Sentiment Analysis → Rating-Based Routing → G
 ## Security
 No API keys, passwords, or OAuth tokens should be committed to this repository.
 
-## Author
-Abhiram Kumar
-
-GitHub: https://github.com/AbhiramKumar
